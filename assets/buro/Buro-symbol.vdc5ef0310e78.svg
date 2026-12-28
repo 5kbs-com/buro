@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<title>Buro</title><defs>
+<linearGradient id="a" x2=".35" y2="1"><stop stop-color="#48b9ff"/><stop offset=".38" stop-color="#2656ff"/><stop offset="1" stop-color="#13228e"/></linearGradient>
+<linearGradient id="b" x2=".84" y2="1"><stop stop-color="#004948"/><stop offset=".48" stop-color="#00b76c"/><stop offset=".72" stop-color="#36ed88"/><stop offset="1" stop-color="#058344"/></linearGradient>
+<linearGradient id="c" x2=".6" y2="1"><stop stop-color="#ffbe51"/><stop offset=".55" stop-color="#ff523a"/><stop offset="1" stop-color="#ea1036"/></linearGradient>
+</defs>
+<path fill="url(#c)" fill-rule="evenodd" d="M25 58 78 51C133 48 133 108 88 115L29 123Q19 124 19 115V75ZM44 80V99L79 94C100 91 98 69 78 73Z"/>
+<path fill="url(#b)" d="M22 38Q29 11 53 9L74 6C118 0 126 60 77 68L47 73Q29 75 22 90V59L73 50C92 48 91 23 73 26L38 32Z"/>
+<path fill="url(#a)" d="M14 19Q14 13 22 12L68 6Q87 3 96 13C73 5 65 27 44 44Q35 53 35 72V122L23 119Q14 117 14 107Z"/>
+<path d="M22 119V43C22 22 48 22 64 9M28 120V51C28 32 51 29 65 12" fill="none" stroke="#fff" opacity=".35" stroke-width="2"/>
+</svg>

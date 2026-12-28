@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<title>Buro Doc</title><defs>
+<linearGradient id="d" x1=".85" x2=".35" y2="1"><stop stop-color="#1129b4"/><stop offset=".5" stop-color="#1c5bff"/><stop offset="1" stop-color="#55ccff"/></linearGradient>
+<linearGradient id="e" x2="1" y2=".4"><stop stop-color="#182799"/><stop offset=".64" stop-color="#134bf1"/><stop offset="1" stop-color="#47cdff"/></linearGradient>
+<linearGradient id="f" x2=".2" y2="1"><stop stop-color="#50c9ff"/><stop offset=".5" stop-color="#cbf5ff"/><stop offset="1" stop-color="#356bff"/></linearGradient>
+</defs>
+<path d="M12 41Q12 30 21 29L99 16Q116 13 116 31V94Q116 103 105 105L30 121Q12 124 12 107Z" fill="url(#e)"/>
+<path fill="url(#f)" d="M12 54 106 25V82Q106 91 98 93L32 108Q16 111 12 116Z"/>
+<path fill="url(#d)" d="M12 106V33Q12 21 24 19L95 6Q115 3 116 29C96 14 102 73 68 81L30 91Q15 94 12 106Z"/>
+<path d="m34 42 42-9M34 57l35-8M34 72l23-6" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="7"/>
+</svg>

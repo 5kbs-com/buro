@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<title>Buro PDF</title><defs>
+<linearGradient id="a" x1=".1" x2=".75" y2="1"><stop stop-color="#ffbb77"/><stop offset=".58" stop-color="#ff4937"/><stop offset="1" stop-color="#b20a21"/></linearGradient>
+<linearGradient id="b" x1=".3" x2=".45" y2="1"><stop stop-color="#9a031c"/><stop offset=".55" stop-color="#fd2a3a"/><stop offset="1" stop-color="#ff897c"/></linearGradient>
+<linearGradient id="c" x2="1" y2=".2"><stop stop-color="#ff8060"/><stop offset=".48" stop-color="#ff3130"/><stop offset="1" stop-color="#9e0720"/></linearGradient>
+</defs>
+<path fill="url(#b)" d="M44 27Q66-11 83 23L120 91Q130 113 99 117L75 86 89 83 62 41 42 63Z"/>
+<path fill="url(#c)" d="M120 91Q123 125 89 118L18 107Q1 104 8 83L29 65 39 82C62 83 88 55 110 101Q120 103 120 91Z"/>
+<path fill="url(#a)" d="M8 98Q0 88 13 70L49 17Q66-4 81 19C67 11 76 51 46 73Q17 87 8 98Z"/>
+<path fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2.5" d="M11 88C22 65 44 71 59 29M25 96C60 81 77 79 94 103"/>
+</svg>

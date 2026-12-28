@@ -1,0 +1,28 @@
+# Buro
+
+> Write documents, work with spreadsheets and annotate PDFs in three free Windows apps. Download the suite or just the app you need.
+
+The download page lists the official Windows packages. Release notes describe changes by version.
+
+## Pages
+
+- [Home](https://buro.kio.run/)
+- [User guide](https://buro.kio.run/guide/)
+- [Download](https://buro.kio.run/download/)
+- [Release notes 0.6.6](https://buro.kio.run/releases/0.6.6/)
+- [Privacy policy](https://buro.kio.run/privacy/)
+- [Terms of use](https://buro.kio.run/terms/)
+- [Licenses](https://buro.kio.run/licenses/)
+- [Trang chủ](https://buro.kio.run/vi/)
+- [Hướng dẫn](https://buro.kio.run/vi/guide/)
+- [Tải xuống](https://buro.kio.run/vi/download/)
+- [Ghi chú phát hành 0.6.6](https://buro.kio.run/vi/releases/0.6.6/)
+- [Quyền riêng tư](https://buro.kio.run/vi/privacy/)
+- [Điều khoản](https://buro.kio.run/vi/terms/)
+- [Giấy phép](https://buro.kio.run/vi/licenses/)
+
+## Resources
+
+- [Site map](https://buro.kio.run/sitemap.xml)
+- [Buro page lookup](https://buro.kio.run/skills/buro-pages/SKILL.md)
+- [5KBS](https://www.5kbs.com/)
